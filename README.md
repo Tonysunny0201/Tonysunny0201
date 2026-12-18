@@ -20,9 +20,9 @@ Here are some ideas to get you started:
 
 ## About Me
 - 🔭 Building production web apps with React, Node, Express, MongoDB
-- 🌱 Currently learning: TypeScript, system design
-- 💼 Freelance developer: client projects deployed on Railway & Vercel
-- 📫 Reach me: your-email@example.com
+- 🌱 Currently learning: Next.js, system design
+- 💼 Freelance developer: client projects deployed on Hostinger, Railway & Vercel
+- 📫 Reach me: tonysunny.work@gmail.com
 
 ## Tech Stack
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
